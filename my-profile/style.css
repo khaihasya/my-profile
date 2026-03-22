@@ -1,0 +1,75 @@
+/* Colors and font */
+
+body {
+	background-color: #fdf0f0;
+    color: darkred;
+    font-family: "Bitcount Prop Double Ink", system-ui;
+    font-size: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 40px;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: center;
+
+}
+
+img {
+    width: 150px;       
+    height: 150px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 3px solid yellowgreen;
+    margin-bottom: 20px;
+}
+
+
+h1, h2, h3{
+	font-family: Courier;
+}
+
+h1 {
+    color: darkgreen;
+    font-family: monospace;
+    font-size: 28px; 
+}
+
+
+h2 {
+    color: yellowgreen;
+    font-family: monospace;
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+ul {
+    list-style: none; 
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+ul li i {
+    font-size: 30px;
+    color: darkred;
+}
+
+
+a {
+    text-decoration: none;
+    color: darkgreen;
+    font-weight: bold;
+}
+
+a:hover {
+    color: black;
+}
